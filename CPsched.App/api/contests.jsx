@@ -4,7 +4,7 @@ let CODEFORCES = 'CF';
 let LEETCODE = 'LC';
 let CODECHEF = 'CC';
 
-let API_ENDPOINT = "https://cpsched.onetincan.tech/contests"
+let API_ENDPOINT = "https://cpsched.onetincan.me/contests"
 
 class Contest {
   constructor(title, startTime, duration, platform, id) {

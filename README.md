@@ -1,11 +1,11 @@
 # CPsched
 
-[onetincan.foo/CPsched](https://onetincan.foo)
+[onetincan.me/CPsched](https://onetincan.me)
 
 CPsched aggregates upcoming contest schedules from Codeforces, Codechef and Leetcode.
 
 ### Hosted ICal
-Subscribe to the ICal at [onetincan.foo/CPsched/contests.ics](https://onetincan.foo/CPsched/) with your calendar app. 
+Subscribe to the ICal at [onetincan.me/CPsched/contests.ics](https://onetincan.me/CPsched/) with your calendar app. 
 Everyday, a github runner populates the ics file with the latest contests.
 
 
